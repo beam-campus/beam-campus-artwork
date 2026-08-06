@@ -5,14 +5,16 @@ here for the detail. This directory did not exist, so three of the four have
 never been decided and the one that was — the body sans — was decided in a
 consuming repository instead of here.
 
-This file closes the monospace, which is the one that was actually hurting.
+This file closes the **monospace**, which is the one that was actually hurting,
+and records the **body sans** that had been in production since the site's first
+commit without anybody writing down what it was.
 
 ## The roles
 
 | Role | Face | Status |
 |------|------|--------|
 | Display / headings | *undecided* | a serif or strong display face conveying academic heritage |
-| Body text | **Hanken Grotesk** | shipped by `beam-campus-net`, decided there rather than here |
+| Body text | **Hanken Grotesk** | **recorded here, 2026-08-07** — shipped since the site's first commit, identified from the binary |
 | **Monospace** | **Fira Mono** | **decided here, 2026-08-07** |
 | Accent (sparing) | *undecided* | a specimen face for presentation title slides |
 

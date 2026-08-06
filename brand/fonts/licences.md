@@ -5,19 +5,27 @@ The style guide has pointed at this file since it was written; it did not exist.
 Every face shipped by this repository is listed here with its licence and where
 it came from. A face with no row is not cleared for use.
 
-| Face | Licence | Upstream | File |
-|------|---------|----------|------|
-| Fira Mono (Regular, Medium) | SIL Open Font License 1.1 | `github.com/mozilla/Fira` | `FiraMono-OFL.txt` |
+| Face | Version | Licence | Upstream | File |
+|------|---------|---------|----------|------|
+| Hanken Grotesk (variable, 100–900) | 3.013 | SIL Open Font License 1.1 | `github.com/marcologous/hanken-grotesk` | `HankenGrotesk-OFL.txt` |
+| Fira Mono (Regular, Medium) | — | SIL Open Font License 1.1 | `github.com/mozilla/Fira` | `FiraMono-OFL.txt` |
 
-## Hanken Grotesk is missing from this table on purpose
+## How Hanken Grotesk was identified, since nobody had written it down
 
-It is shipped by `beam-campus-net` in `apps/beam_campus_web/priv/static/fonts/`
-and was never recorded here, so this repository cannot say what licence it is
-under or where it came from. It is almost certainly the OFL release, and
-"almost certainly" is not a licence record.
+It arrived in `beam-campus-net`'s **first commit** as part of the initial
+scaffold, with no note saying what it was or why. This repository could
+therefore not say what licence the site was serving under, and "almost
+certainly the OFL release" is not a licence record.
 
-**Owed:** confirm the source and version, copy the licence file in beside the
-font in the consuming repo, and add its row above.
+The font answered for itself. Its own `name` table carries the designer
+(Alfredo Marco Pradil, Hanken Design Co.), the version, the licence and the
+upstream URL, and the copyright line in the upstream `OFL.txt` matches the one
+compiled into the binary exactly — so the licence file above is the right one
+for the exact file being served, rather than a plausible one found by search.
+
+⚠ **The site had been redistributing it for months with no licence file.**
+Serving a webfont is redistribution and the OFL requires the notice travel with
+it. Fixed in both repositories.
 
 ## What the OFL requires of us
 
